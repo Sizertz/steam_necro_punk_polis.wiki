@@ -46,11 +46,11 @@ je peux vouloir faire un commit dans plusieurs cas de figure :
 * **je veux récupérer les modifs des autres**
 
 ### Remarque
-Ce qui est bien avec git c'est que tant que le commit existe rien de son contenu n'est perdu.
-
-Faire des commit de tout et n'importe quoi c'est pas une bonne pratique parce que ça salit le repo et l'historique.
-
-MAIS dans le doute, avant de faire une opération git quelconque, il vaut toujours mieux commit ses modifs.
+> Ce qui est bien avec git c'est que tant que le commit existe rien de son contenu n'est perdu.
+> 
+> Faire des commit de tout et n'importe quoi c'est pas une bonne pratique parce que ça salit le repo et l'historique.
+> 
+> MAIS dans le doute, avant de faire une opération git quelconque, il vaut toujours mieux commit ses modifs.
 
 
 ### Quelques exceptions à l'ordre ci-dessus
