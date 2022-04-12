@@ -8,7 +8,7 @@ Les 3 idées que je voudrais voir briller, par ordre de priorité :
 ## Proposition
 Ci-dessous je vous fais une proposition de world-building.
 Rien n'est gravé dans le marbre. La priorité n°1 reste l'impact visuel de l'image.
-Je suis ouvert à toute proposition.
+Je suis ouvert à toute proposition, tant que c'est justifié et que ça amène à une image qui fonctionne.
 
 ### Backstory
 Une civilisation en ruine parce que sa culture est obnubilée par la mort.
@@ -22,6 +22,7 @@ Des éléments décoratifs Art Nouveau font le lien entre l'industriel et l'orga
 Les tombeaux ouverts créent un motif de trou noir qui évoque le néant de la mort : porte de mausolée, tombe ouverte,  mur de catacombe.
 Pour éviter de se perdre dans quelque chose de trop grand, peut-être qu'on peut centrer la scène sur un seul mausolée (intérieur ou extérieur ?).
 On peut facilement justifier beaucoup de brouillard et donc jouer sur des silhouettes distantes pour suggérer la taille réelle de la cité sans avoir à faire trop de détails.
+ 
 
 ### Remarques
 J'ai mis un peu de côté quelques idées qu'on avait eu au début:
