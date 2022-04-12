@@ -8,7 +8,7 @@ Les 3 idées que je voudrais voir briller, par ordre de priorité :
 ## Proposition
 Ci-dessous je vous fais une proposition de world-building.
 Rien n'est gravé dans le marbre. La priorité n°1 reste l'impact visuel de l'image.
-Je suis ouvert à toute proposition 
+Je suis ouvert à toute proposition.
 
 ### Backstory
 Une civilisation en ruine parce que sa culture est obnubilée par la mort.
