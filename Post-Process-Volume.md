@@ -1,0 +1,42 @@
+# Global Post Process
+
+Un élément indispensable a avoir dans une scène Unreal, le "Post Process Volume" est un objet permettant d’influencer tous les aspects de l'image, les plus importants étant: La luminosité, le contraste, plusieurs outil de colorimétrie, des filtres, et enfin les paramètres de calcul de lumière.
+
+![image](https://user-images.githubusercontent.com/23343501/168490917-f5dccfb1-7b99-4339-8042-4b36fc11fc6a.png)
+
+Il est la base d'une scène, et devras être paramétré dès le début!
+
+## Luminosity:
+
+Première décision, la luminosité ! Étant donné la nature du rendu final (un travelling léger de caméra), il n'es pas très utile d'avoir une luminosité adaptative, et donc, nous paramétrerons la luminosité manuellement.
+
+![image](https://user-images.githubusercontent.com/23343501/168490853-ebfcbcba-5733-4375-b5f7-ec40f8e81a61.png)
+
+## Other Color Grading:
+
+Pour ce qui est du contraste, de la colorimétrie et autres filtres, ce seront des options que nous pourrons tenter de modifier, lorsque l'on passera au lighting de la scène, pour avoir un contrôle sur le rendu final.
+
+![image](https://user-images.githubusercontent.com/23343501/168490890-7247b810-df41-4b29-bf69-3269dc684329.png)
+
+## Global illumination
+
+Cependant, le Post Process Volume nous permet de passer outre les paramètre de lighting de base de notre scène, en choisissant nos méthodes de calcul de "Global Illumination" et de "Réflexion", qui par défaut dans Unreal Engine 5 sont définis sur *Lumen*.
+
+![image](https://user-images.githubusercontent.com/23343501/168491164-fea1d4be-1658-4a5b-9289-c965513e6418.png)
+
+Il s'agit d'un choix assez important, qui peut avoir une influence drastique sur le rendu final. Il est très utile d'activer *Lumen* pour les Sources lumineuses qui ne seront **Movable**.
+
+## Lighting Build
+
+Enfin, pour terminer, il permet d'influencer les paramètres de "*Lighting build*", grâce a quelques paramètres supplémentaires.
+
+![image](https://user-images.githubusercontent.com/23343501/168491393-fbcbf204-3520-4bb1-a4d1-25f020e0c1a2.png)
+
+
+## Notes
+
+L'objet *Post Process Volume* peut être définis comme étant Global, ce qui permet d'influencer les paramètres par **Level**. Cependant, si on ajoute un nouveau *Post Process Volume*, ce nouvel objet aura la priorité lorsque la caméra sera dans l'espace du volume.
+*(peut être assez utile pour créer des effets)*
+
+![image](https://user-images.githubusercontent.com/23343501/168491570-76b46a0b-be41-4ad4-8246-43b37a38d50f.png)
+
