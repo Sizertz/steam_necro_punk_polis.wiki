@@ -91,4 +91,9 @@ Tout ce qui apparaitra en rouge aura une qualité très haute (voir trop haute, 
 
 ![image](https://user-images.githubusercontent.com/23343501/168589825-5894b579-7e9a-4c2e-8884-59f34eca858a.png)
 
+Comme dis précédemment, c'est un réglage qui se fait **par objet**, il faut donc aller dans les paramètres *Lighting* de chaque objet pour manuellement augmenter la résolution là où ce sera nécessaire.
+
+*(il vaut mieux travailler avec des puissances de 2)*
+
+![image](https://user-images.githubusercontent.com/23343501/168590400-3d178d25-015a-4fc2-8ec1-733ad076eeab.png)
 
