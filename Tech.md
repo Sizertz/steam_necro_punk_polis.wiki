@@ -97,3 +97,11 @@ Comme dis précédemment, c'est un réglage qui se fait **par objet**, il faut d
 
 ![image](https://user-images.githubusercontent.com/23343501/168590400-3d178d25-015a-4fc2-8ec1-733ad076eeab.png)
 
+## Reflexion Capture
+
+Lorsque l'on Build, les réflexions de nos objets sont calculés sellons une projection du monde autour de nous.
+Le soucis étant que si on se place dans une caverne et que les objets au sol réfléchissent les lumières du ciel, ça ne semble pas très approprié.
+
+**Introducing "Reflexion Capture"**, un objet qui créé une nouvelle carte de réflexion basé sur la projection autour d'elle.
+
+Par défaut, tous les objets proche de cette *Reflexion Capture* seront influencés par cette dernière.
