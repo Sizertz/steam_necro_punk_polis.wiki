@@ -67,12 +67,28 @@ Tout ce qui vas suivre se passe dans les ***World Settings***
 
 Les paramètres importants pour augmenter la qualité du *Build*: 
 
-**-Num Indirect Lighting Bounces** Quantité de rebons permis par les rayons provenants des lumières de la scene 
+**-Num Indirect Lighting Bounces** Quantité de rebonds permis par les rayons provenant des lumières de la scène 
 
-**-Num Sky Lighting Bounces** Quantité de rebons permis par les rayons provenants du SkyDome et SkyLight 
+**-Num Sky Lighting Bounces** Quantité de rebonds permis par les rayons provenant du SkyDome et SkyLight 
 
 **-Static lighting Level Scale** *Très important !* Il s'agit de la taille des rayons lumineux 1 = 1 UE Unit, et le baisser augmentera la qualité globale, au détriment du temps de calcul. 
 
 **-Indirect Lighting Quality** la qualité Globale du build 
 
 ![image](https://user-images.githubusercontent.com/23343501/168588453-7ba7ff22-9d71-422a-b4b6-152494d92096.png)
+
+## Lightmass Density
+
+La résolution de nos ombres
+
+Chaque objet de notre scène a une texture qui lui sera associé pour le calcul des ombres, et il est donc possible d'augmenter la résolution de notre texture pour augmenter la qualité du Build.
+
+Il est possible de visualiser ça grâce au mode de vu *Lighting Density* dans le viewport. 
+
+![image](https://user-images.githubusercontent.com/23343501/168589048-e5dec229-a974-4953-a7be-7fd102912eb2.png)
+
+Tout ce qui apparaitra en rouge aura une qualité très haute (voir trop haute, et tout ce qui sera en bleu, risque de créer des artefacts **MOCHES**).
+
+![image](https://user-images.githubusercontent.com/23343501/168589825-5894b579-7e9a-4c2e-8884-59f34eca858a.png)
+
+
