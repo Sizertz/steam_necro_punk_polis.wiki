@@ -66,7 +66,13 @@ Il peut être trouvé dans *Create -> All Classes -> Lightmass Portal*
 Tout ce qui vas suivre se passe dans les ***World Settings***
 
 Les paramètres importants pour augmenter la qualité du *Build*: 
+
 **-Num Indirect Lighting Bounces** Quantité de rebons permis par les rayons provenants des lumières de la scene 
+
 **-Num Sky Lighting Bounces** Quantité de rebons permis par les rayons provenants du SkyDome et SkyLight 
+
 **-Static lighting Level Scale** *Très important !* Il s'agit de la taille des rayons lumineux 1 = 1 UE Unit, et le baisser augmentera la qualité globale, au détriment du temps de calcul. 
+
 **-Indirect Lighting Quality** la qualité Globale du build 
+
+![image](https://user-images.githubusercontent.com/23343501/168588453-7ba7ff22-9d71-422a-b4b6-152494d92096.png)
