@@ -43,3 +43,25 @@ L'objet *Post Process Volume* peut être définis comme étant Global, ce qui pe
 
 ![image](https://user-images.githubusercontent.com/23343501/168491570-76b46a0b-be41-4ad4-8246-43b37a38d50f.png)
 
+
+# Build
+
+Ce qu'il est important à savoir c'est que l'action "*Build*" n'est efficace que sur les sources de lumières dites *Statiques* ou *Stationnaires*.
+
+
+## Lightmass Importance Volume
+
+Le *Lightmass Importance Volume* est un volume qui vas permettre de restreindre le **bake** a certaines zones des levels.
+Il peut être trouvé dans *Create -> Volume -> Lightmass Importance Volume*
+
+*Il est important de drag drop un volume pour qu'il apparaisse dans un level, cliquer dessus n'es pas suffisant*
+
+## Lightmass Portal
+
+Un Autre volume qui vas permettre de prioriser une certaine zone, pour que la plupars des rayons y soient dirigés (*influence la qualité du Build, pas le lighting en lui même*).
+Il peut être trouvé dans *Create -> All Classes -> Lightmass Portal*
+
+## Lightmass Settings
+### World Settings 
+Tout ce qui vas suivre se passe dans les ***World Settings***
+
