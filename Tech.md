@@ -1,11 +1,8 @@
 This is the tech section.
 
-# Lighting
-
-
-
 
 # VFX
+
 
 ## Steam
 
