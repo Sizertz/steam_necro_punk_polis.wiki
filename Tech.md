@@ -1,5 +1,94 @@
 This is the tech section.
 
+# VFX
+
+
+
+
+# Lighting
+
+
+
+
+# Matériaux
+
+Deux solutions trouvés pour assigner des textures a des assets:
+
+## Les objets ont étés texturés
+
+Dans le cas où un travail a été fait en amont sur substance Painter, il a fallut créer un matériaux simple, pouvant accueillir les textures que l'on importerai pour un asset.
+
+### Le *Base Material*
+
+J'ai donc créé un matériel assez simple récupérant des textures et les renvoyant dans les sorties.
+Cependant, j'ai fait de ces textures des paramètres.
+
+![image](https://user-images.githubusercontent.com/23343501/169030319-796bc14f-67d0-47cd-a1f5-6af90cc5debc.png)
+
+### Les Instances
+
+Il est maintenant possible de créer des Instances de ce *"Base Material"*...
+
+![image](https://user-images.githubusercontent.com/23343501/169030975-c5cffc50-7860-4229-811d-c27b649d0907.png)
+
+
+.. Et d'éditer ces instances pour leur assigner une texture différente.
+
+![image](https://user-images.githubusercontent.com/23343501/169031285-33338d4e-4de1-4dee-8853-b97d68994684.png)
+
+
+Cela permet de se simplifier la vie avec un unique Matériau, qui peut être modifié a la guise.
+Les textures s'adaptent naturellement aux UVs des assets, c'est donc adaptable.
+
+Il faut juste penser a aller éditer les objets depuis le *Content Browser* pour leur assigner l'Instance du materiau, et ainsi éviter d'avoir a le faire a chaque fois.
+
+![image](https://user-images.githubusercontent.com/23343501/169034256-a302ea06-c2bb-4279-96bf-fd98ffbe16f0.png)
+
+
+## Les matériaux Quixel Bridge
+
+Dans l'*Unreal Engine 5* nous avons la chance d'avoir une intégration native de l'application *Bridge* de Quixel.
+Cette application nous permet d’accéder a la bibliothèque d'assets ET de textures de *Megascan*.
+
+![image](https://user-images.githubusercontent.com/23343501/169036237-f1242d6c-e0da-49c7-ab27-29004e042dbd.png)
+
+De là, on peut télécharger une texture et l'ajouter a notre projet, simplement en cliquant sur télécharger, et ajouter.
+
+![image](https://user-images.githubusercontent.com/23343501/169036769-5a3b3247-6573-48f4-a75e-0395eece6adf.png)    
+![image](https://user-images.githubusercontent.com/23343501/169036833-888d5539-3ac6-490e-ab4c-8823596b9812.png)
+
+C'est vraiment la méthode la plus simple d'ajouter un matériau de qualité a un environnent, le seul soucis étant que sur des grandes surface, il suffit de reculer un peu, pour remarquer immédiatement que la texture se répète.
+Il existe un plugin, nous permettant de masquer cet effet, en changeant la disposition des textures: Il s'agit de OpenLand
+
+https://www.unrealengine.com/marketplace/en-US/product/openland-customizable-landscape-auto-material
+
+Il est payant, et avec un peu de temps, il serait possible de s'en passer, mais vu la taille du projet, si l'on doit se résoudre a utiliser des textures de la librairie Megascan, il vaudra mieux l'avoir a disposition.
+
+
+
+# Rendu
+
+Pour un rendu Cinématique, et par "cinématique" j'entends "proche d'un rendu caméra", il faut faire quelques ajustements dans Unreal.
+
+
+## Le *framerate*
+
+Une caméra filmant a 24 images/secondes, il serait pertinent d'avoir un rendu final en 24 *fps*.
+Pour le paramétrer, il faudra penser a modifier les valeurs de *framerate* lors des rendus caméra.
+Le "Réalisme" viendrait du **Motion Blur** qui serait ajouté, ce qui rapprocherai a une valeur de 0.5 dans Unreal, des caméra qui ont un shutter-angle de 180°.
+
+## La taille du capteur 
+
+L'idée serait de passer en 16:9 DSR sur notre caméra Unreal, Ce qui nous permet d'émuler un capteur grand format directement avec la caméra.
+Ce faisant, le champs de vision de la caméra augment, et il faudra le réadapter en utilisant la *focal length*.
+
+## La profondeur de champs
+
+Il s'agit d'un *flou de profondeur*, définis par la taille d'ouverture de *l'aperture* de la camera.
+Il permet de faire ressortir une zone en appliquant un flou progressif, selon la distance de la zone de focus.
+Vu que notre plan est un paysage, sans objet a faire particulièrement ressortir, il ne serait pas pertinent d'en avoir un.
+Cependant, ça peut rester un choix artistique, et il vaut mieux savoir l'utiliser, car il est influencé par la valeur de *focal length*.
+
 
 # Global Post Process
 
