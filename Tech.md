@@ -16,7 +16,7 @@ Après quelques tests, et en réadaptant un des presets du plugin, je suis arriv
 
 Il ne reste plus qu'a chercher d'autres idées a tester, pour tenter d'ajouter un peu de dynamisme a une scène presque statique.
 
-(Idées en vrac: sparks, flash of lighting, fog)
+*(Idées en vrac: sparks, flash of lighting, fog)*
 
 
 # Matériaux
