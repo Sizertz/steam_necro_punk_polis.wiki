@@ -1,13 +1,25 @@
 This is the tech section.
 
-# VFX
-
-
-
-
 # Lighting
 
 
+
+
+# VFX
+
+## Steam
+
+Pour le rendu Final, au vues de l'influence Steampunk sur le projet, il semblait clair qu'il est nécessaire d'avoir au moins un effet de vapeur.
+Et c'est l'occasion d'essayer le plugin Niagara, intégré de base avec la version 5 d'Unreal Engine 5.
+
+Après quelques tests, et en réadaptant un des presets du plugin, je suis arrivé a une version satisfaisante d'un effet de fuite de vapeur éventuellement réutilisable.
+
+![image](https://user-images.githubusercontent.com/23343501/169045928-7a56f2c8-1926-4bd0-908b-95c0993fa5c8.png)
+
+
+Il ne reste plus qu'a chercher d'autres idées a tester, pour tenter d'ajouter un peu de dynamisme a une scène presque statique.
+
+(Idées en vrac: sparks, flash of lighting, fog)
 
 
 # Matériaux
